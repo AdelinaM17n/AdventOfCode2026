@@ -13,4 +13,5 @@ solution = fn part ->
   |> Enum.reduce(1, fn {x, _y}, acc -> String.to_integer(x) * acc end)
 end
 
-IO.puts(solution.(2))
+IO.puts("Part 1: #{solution.(1)}")
+IO.puts("Part 2: #{solution.(2)}")
